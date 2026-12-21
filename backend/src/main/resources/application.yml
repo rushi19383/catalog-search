@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: catalog-search
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/catalog}
+
+server:
+  port: ${PORT:8080}
+
+catalog:
+  seed:
+    # Seeds 50,000 generated rows + 7 fixtures when the products collection is empty.
+    enabled: ${CATALOG_SEED_ENABLED:true}
+    generated-count: 50000
